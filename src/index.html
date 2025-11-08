@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Solary</title>
+    <link rel="stylesheet" href="../assets/output.css" />
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://kit.fontawesome.com/a2e0a3f6a2.js" crossorigin="anonymous"></script>
+    <style>
+      ::-webkit-scrollbar {
+        width: 0;
+        height: 0;
+      }
+    </style>
+  </head>
+  <body bgcolor="#000">
+    <div class="flex h-screen bg-gray-900 text-gray-200 font-poppins overflow-hidden">
+  <!-- Sidebar -->
+  <aside class="w-64 flex flex-col p-4 bg-black/90 backdrop-blur-lg border-r border-white/10">
+    <!-- Brand -->
+    <div class="flex items-center mb-10 gap-2">
+      <img src="../assets/image/kiwi-svgrepo-com.svg" alt="logo" class="w-8">
+      <span class="text-2xl font-bold text-white">Soundly</span>
+    </div>
+
+    <!-- Nav Menu -->
+    <nav class="flex flex-col space-y-4 gap-2 text-sm text-2xl">
+      <a href="#" class="flex items-center gap-3 hover:text-white transition">
+        <i class="fa-solid fa-house-chimney" style="color: #ffffff;"></i> Home
+      </a>
+      <a href="#" class="flex items-center gap-3 hover:text-white transition">
+        <i class="fa-solid fa-magnifying-glass"></i> Search
+      </a>
+      <a href="#" class="flex items-center gap-3 hover:text-white transition">
+        <i class="fa-solid fa-book"></i> Your Library
+      </a>
+    </nav>
+
+    <!-- Divider -->
+    <div class="border-t border-gray-700 my-4"></div>
+
+    <!-- Playlist / Shortcuts -->
+    <nav class="flex-1 overflow-y-auto space-y-3 text-md font-semibold">
+      <a href="#" class="block hover:text-white transition">🔥 Hot Hits Indo</a>
+      <a href="#" class="block hover:text-white transition">🎧 Coding Lo-Fi</a>
+      <a href="#" class="block hover:text-white transition">💔 Sad Chill</a>
+      <a href="#" class="block hover:text-white transition">🚗 Driving Mode</a>
+      <a href="#" class="block hover:text-white transition">🎶 Daily Mix</a>
+      <a href="#" class="block hover:text-white transition">📀 Retro 90s</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+<main class="flex-1 p-10 overflow-y-auto relative bg-transparent min-h-screen overflow-hidden">
+
+  <!-- 🎥 Video Background -->
+  <video autoplay muted loop playsinline onloadedmetadata="this.playbackRate=0.7"
+    class="absolute inset-0 w-full h-full object-cover opacity-100 animate-fadeInSlow">
+    <source src="../assets/video/bg-black-gradient.mp4" type="video/mp4">
+  </video>
+
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/90 backdrop-blur-md"></div>
+
+  <main class="flex-1 overflow-y-auto p-6 md:p-8 ml-0 md:ml-0 space-y-12 relative z-10">
+
+    <!-- Hero Section -->
+    <section
+      class="relative bg-white/5 hover:bg-white/10 backdrop-blur-lg border border-white/10 rounded-2xl p-6 shadow-lg transition duration-300">
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-2">Good Evening, Yfannnn 👋</h1>
+      <p class="text-gray-300 text-sm md:text-base">Let’s play something you love today!</p>
+    </section>
+
+    <!-- Trending Section -->
+    <section>
+      <h2 class="text-xl font-semibold mb-4 text-white">Trending Now</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+        <div
+          class="bg-gradient-to-br from-purple-700/40 to-pink-600/30 backdrop-blur-lg p-4 rounded-xl shadow-md hover:scale-105 transition">
+          <img src="https://i.scdn.co/image/ab67706c0000bebb3dcf4e27f58e82dcaa8e67a1" class="rounded-lg mb-3"
+            alt="">
+          <h3 class="text-sm font-semibold text-white">Top Global</h3>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-blue-600/40 to-cyan-500/30 backdrop-blur-lg p-4 rounded-xl shadow-md hover:scale-105 transition">
+          <img src="https://i.scdn.co/image/ab67706c0000bebbc9ed54c874bcad5d1cfaddf1" class="rounded-lg mb-3"
+            alt="">
+          <h3 class="text-sm font-semibold text-white">Pop Rising</h3>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-emerald-600/40 to-lime-500/20 backdrop-blur-lg p-4 rounded-xl shadow-md hover:scale-105 transition">
+          <img src="https://i.scdn.co/image/ab67706c0000bebb6d019d63bafcb95d3b2a67cf" class="rounded-lg mb-3"
+            alt="">
+          <h3 class="text-sm font-semibold text-white">Chill Vibes</h3>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-red-600/40 to-orange-500/30 backdrop-blur-lg p-4 rounded-xl shadow-md hover:scale-105 transition">
+          <img src="https://i.scdn.co/image/ab67706c0000bebb4bb404c20f7fcb27c6724a6e" class="rounded-lg mb-3"
+            alt="">
+          <h3 class="text-sm font-semibold text-white">Hip Hop Hits</h3>
+        </div>
+
+        <div
+          class="bg-gradient-to-br from-yellow-500/30 to-orange-400/20 backdrop-blur-lg p-4 rounded-xl shadow-md hover:scale-105 transition">
+          <img src="https://i.scdn.co/image/ab67706c0000bebba34e2c1a0d1b1a1324821f4c" class="rounded-lg mb-3"
+            alt="">
+          <h3 class="text-sm font-semibold text-white">Indonesia Top</h3>
+        </div>
+      </div>
+    </section>
+<section>
+  <h2 class="text-xl font-semibold mb-4 text-white">Recommended For You</h2>
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+    
+    <!-- Artist Card Template -->
+    <div class="bg-white/10 hover:bg-white/20 backdrop-blur-lg rounded-xl p-4 transition duration-300 shadow-lg hover:scale-105 cursor-pointer group">
+      <div class="relative overflow-hidden rounded-lg mb-3 h-48">
+        <img src="../assets/image/download (7) (2).jpg" alt="Joji"
+             class="w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </div>
+      <h3 class="text-sm font-semibold text-white">Joji</h3>
+      <p class="text-xs text-gray-300">Alternative R&B</p>
+    </div>
+
+    <div class="bg-white/10 hover:bg-white/20 backdrop-blur-lg rounded-xl p-4 transition duration-300 shadow-lg hover:scale-105 cursor-pointer group">
+      <div class="relative overflow-hidden rounded-lg mb-3 h-48">
+        <img src="../assets/image/The Weeknd Releases Deluxe Version of 'After Hours' - Pursuit Of Dopeness (1).jpg" alt="The Weeknd"
+             class="w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </div>
+      <h3 class="text-sm font-semibold text-white">The Weeknd</h3>
+      <p class="text-xs text-gray-300">Pop / Synthwave</p>
+    </div>
+
+    <div class="bg-white/10 hover:bg-white/20 backdrop-blur-lg rounded-xl p-4 transition duration-300 shadow-lg hover:scale-105 cursor-pointer group">
+      <div class="relative overflow-hidden rounded-lg mb-3 h-48">
+        <img src="../assets/image/download (6) (1).jpg" alt="Lauv"
+             class="w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </div>
+      <h3 class="text-sm font-semibold text-white">Lauv</h3>
+      <p class="text-xs text-gray-300">Indie Pop</p>
+    </div>
+
+    <div class="bg-white/10 hover:bg-white/20 backdrop-blur-lg rounded-xl p-4 transition duration-300 shadow-lg hover:scale-105 cursor-pointer group">
+      <div class="relative overflow-hidden rounded-lg mb-3 h-48">
+        <img src="../assets/image/Billie Eilish (1).jpg" alt="Billie Eilish"
+             class="w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </div>
+      <h3 class="text-sm font-semibold text-white">Billie Eilish</h3>
+      <p class="text-xs text-gray-300">Electropop</p>
+    </div>
+
+    <div class="bg-white/10 hover:bg-white/20 backdrop-blur-lg rounded-xl p-4 transition duration-300 shadow-lg hover:scale-105 cursor-pointer group">
+      <div class="relative overflow-hidden rounded-lg mb-3 h-48">
+        <img src="../assets/image/download (7).jpg" alt="Taylor Swift"
+             class="w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-110">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300"></div>
+      </div>
+      <h3 class="text-sm font-semibold text-white">Taylor Swift</h3>
+      <p class="text-xs text-gray-300">Pop / Country</p>
+    </div>
+  </div>
+</section>
+  </main>
+</main>
+
+
+<!-- Now Playing Bar -->
+  <footer class="fixed bottom-0 left-0 right-0 bg-white/10 backdrop-blur-md border-t border-white/10 p-3 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <img src="../assets/image/Billie Eilish (1).jpg" class="w-10 h-10 rounded" alt="cover">
+      <div>
+        <p class="text-sm font-semibold text-white">Lovely</p>
+        <p class="text-xs text-gray-400">Billie Eilish</p>
+      </div>
+    </div>
+    <div class="flex gap-4 text-xl text-gray-300">
+      <i class="fa-solid fa-backward-step hover:text-green-400"></i>
+      <i class="fa-solid fa-circle-play text-green-500"></i>
+      <i class="fa-solid fa-forward-step hover:text-green-400"></i>
+    </div>
+    <div class="text-xs text-gray-400">2:15 / 3:45</div>
+  </footer>
+</div>
+</div>
+  </body>
+</html>
